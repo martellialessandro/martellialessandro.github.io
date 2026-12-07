@@ -1,11 +1,13 @@
-## layout: post
+---
+layout: post
 title: "Bitcoin contro i computer quantistici: la fisica fa paura, ma la politica della blockchain di più"
 date: 2026-12-07
-category: Mercati
-tags: \[bitcoin, crypto, quantum computing, blockchain, exchange, mercati\]
+categories: [Mercati]
+tags: [bitcoin, crypto, quantum computing, blockchain, exchange, mercati\]
 reading_time: "8 min"
 author: Alessandro Martelli
 excerpt: "Dai massimi di oltre 126.000 dollari alla scivolata sotto i 50.000: perché l'ansia da 'apocalisse quantistica' ha mandato in tilt i prezzi, quali sono i veri limiti politici di Bitcoin e come si stanno muovendo i grandi exchange."
+---
 
 C’è una regola non scritta sui mercati finanziari: quando arriva una tecnologia, prima gli investitori la comprano a leva, e poi la vendono in preda al panico al primo titolo apocalittico.
 
