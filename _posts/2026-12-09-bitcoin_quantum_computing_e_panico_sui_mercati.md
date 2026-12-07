@@ -1,6 +1,6 @@
 ## layout: post
 title: "Bitcoin contro i computer quantistici: la fisica fa paura, ma la politica della blockchain di più"
-date: 2026-12-07
+date: 2026-12-09
 category: Mercati
 tags: \[bitcoin, crypto, quantum computing, blockchain, exchange, mercati\]
 reading_time: "8 min"
